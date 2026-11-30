@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T16:27:53.449Z",
+  "generatedAt": "2026-11-30T17:12:17.928Z",
   "report": [
     {
       "id": "starbucks-us",
@@ -8,20 +8,18 @@
     },
     {
       "id": "dunkin-us",
-      "status": "verified",
-      "confidence": "medium",
-      "url": "https://www.dunkindonuts.com/rewards/"
+      "status": "active",
+      "reason": "page has no birthday reward"
     },
     {
       "id": "krispy-kreme-us",
-      "status": "verified",
-      "confidence": "medium",
-      "url": "https://www.krispykreme.com/rewards"
+      "status": "active",
+      "reason": "page has no birthday reward"
     },
     {
       "id": "baskin-robbins-us",
       "status": "skipped",
-      "reason": "The operation was aborted due to timeout"
+      "reason": "HTTP 403"
     },
     {
       "id": "cold-stone-us",
@@ -42,14 +40,13 @@
     },
     {
       "id": "taco-bell-us",
-      "status": "verified",
-      "confidence": "medium",
-      "url": "https://www.tacobell.com/newsroom/taco-bell-and-milk-bar-launch-new-birthday-cake-churros-nationwide"
+      "status": "active",
+      "reason": "The operation was aborted due to timeout"
     },
     {
       "id": "dennys-us",
       "status": "skipped",
-      "reason": "HTTP 404"
+      "reason": "HTTP 403"
     },
     {
       "id": "ihop-us",
@@ -59,7 +56,7 @@
     {
       "id": "olive-garden-us",
       "status": "skipped",
-      "reason": "The operation was aborted due to timeout"
+      "reason": "HTTP 403"
     },
     {
       "id": "applebees-us",
@@ -68,14 +65,14 @@
     },
     {
       "id": "red-robin-us",
-      "status": "verified",
-      "confidence": "high",
-      "url": "https://www.redrobin.com/rewards"
+      "status": "active",
+      "reason": "HTTP 403"
     },
     {
       "id": "buffalo-wild-wings-us",
-      "status": "stale",
-      "reason": "HTTP 404"
+      "status": "verified",
+      "confidence": "high",
+      "url": "https://www.buffalowildwings.com/rewards/"
     },
     {
       "id": "jersey-mikes-us",
@@ -90,13 +87,12 @@
     {
       "id": "dominos-us",
       "status": "skipped",
-      "reason": "HTTP 404"
+      "reason": "page has no birthday reward"
     },
     {
       "id": "papa-johns-us",
-      "status": "verified",
-      "confidence": "medium",
-      "url": "https://www.papajohns.com/contact-us/frequently-asked-papa-rewards-birthday-questions.html"
+      "status": "active",
+      "reason": "redirected off the brand's domain"
     },
     {
       "id": "sephora-us",
@@ -159,12 +155,12 @@
     {
       "id": "michaels-us",
       "status": "skipped",
-      "reason": "page has no birthday reward"
+      "reason": "HTTP 403"
     },
     {
       "id": "joann-us",
       "status": "skipped",
-      "reason": "redirected off the brand's domain"
+      "reason": "HTTP 403"
     },
     {
       "id": "starbucks-gb",
@@ -225,8 +221,8 @@
     },
     {
       "id": "sonic-us",
-      "status": "active",
-      "reason": "HTTP 404"
+      "status": "stale",
+      "reason": "HTTP 403"
     },
     {
       "id": "arbys-us",
@@ -245,15 +241,13 @@
     },
     {
       "id": "wingstop-us",
-      "status": "verified",
-      "confidence": "high",
-      "url": "https://www.wingstop.com/club-wingstop-terms/notice-of-financial-incentives"
+      "status": "active",
+      "reason": "page has no birthday reward"
     },
     {
       "id": "qdoba-us",
-      "status": "verified",
-      "confidence": "medium",
-      "url": "https://www.qdoba.com/rewards"
+      "status": "active",
+      "reason": "HTTP 403"
     },
     {
       "id": "moes-us",
@@ -275,15 +269,13 @@
     },
     {
       "id": "tropical-smoothie-us",
-      "status": "verified",
-      "confidence": "medium",
-      "url": "https://www.tropicalsmoothiecafe.com/rewards"
+      "status": "active",
+      "reason": "HTTP 403"
     },
     {
       "id": "einstein-bros-us",
-      "status": "verified",
-      "confidence": "medium",
-      "url": "https://www.einsteinbros.com/rewards/"
+      "status": "active",
+      "reason": "HTTP 403"
     },
     {
       "id": "dairy-queen-us",
@@ -293,9 +285,8 @@
     },
     {
       "id": "insomnia-cookies-us",
-      "status": "verified",
-      "confidence": "medium",
-      "url": "https://insomniacookies.com/products/6-happy-birthday-gift-box"
+      "status": "active",
+      "reason": "HTTP 403"
     },
     {
       "id": "nothing-bundt-cakes-us",
@@ -334,7 +325,7 @@
     {
       "id": "pizza-hut-us",
       "status": "skipped",
-      "reason": "The operation was aborted due to timeout"
+      "reason": "HTTP 403"
     },
     {
       "id": "marcos-us",
@@ -344,9 +335,8 @@
     },
     {
       "id": "blaze-pizza-us",
-      "status": "verified",
-      "confidence": "medium",
-      "url": "https://www.blazepizza.com/rewards"
+      "status": "active",
+      "reason": "HTTP 403"
     },
     {
       "id": "lush-us",

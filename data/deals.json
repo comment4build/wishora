@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T16:27:53.448Z",
+  "generatedAt": "2026-11-30T17:12:17.927Z",
   "deals": [
     {
       "id": "dunkin-us",
@@ -32,8 +32,9 @@
       "firstSeen": "2026-11-07",
       "lastVerified": "2026-11-23",
       "status": "active",
-      "failures": 0,
-      "changedAt": null
+      "failures": 1,
+      "changedAt": null,
+      "lastError": "page has no birthday reward"
     },
     {
       "id": "krispy-kreme-us",
@@ -72,8 +73,9 @@
       "firstSeen": "2026-11-07",
       "lastVerified": "2026-11-23",
       "status": "active",
-      "failures": 0,
-      "changedAt": null
+      "failures": 1,
+      "changedAt": null,
+      "lastError": "page has no birthday reward"
     },
     {
       "id": "cold-stone-us",
@@ -106,7 +108,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -143,7 +145,7 @@
       "timingVerified": true,
       "confidence": "high",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -183,8 +185,9 @@
       "firstSeen": "2026-11-07",
       "lastVerified": "2026-11-23",
       "status": "active",
-      "failures": 0,
-      "changedAt": null
+      "failures": 1,
+      "changedAt": null,
+      "lastError": "The operation was aborted due to timeout"
     },
     {
       "id": "red-robin-us",
@@ -218,8 +221,9 @@
       "firstSeen": "2026-11-07",
       "lastVerified": "2026-11-23",
       "status": "active",
-      "failures": 0,
-      "changedAt": null
+      "failures": 1,
+      "changedAt": null,
+      "lastError": "HTTP 403"
     },
     {
       "id": "buffalo-wild-wings-us",
@@ -254,11 +258,10 @@
       "timingVerified": true,
       "confidence": "high",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-09",
-      "status": "stale",
-      "failures": 2,
-      "changedAt": null,
-      "lastError": "HTTP 404"
+      "lastVerified": "2026-11-30",
+      "status": "active",
+      "failures": 0,
+      "changedAt": null
     },
     {
       "id": "papa-johns-us",
@@ -296,8 +299,9 @@
       "firstSeen": "2026-11-07",
       "lastVerified": "2026-11-23",
       "status": "active",
-      "failures": 0,
-      "changedAt": null
+      "failures": 1,
+      "changedAt": null,
+      "lastError": "redirected off the brand's domain"
     },
     {
       "id": "ulta-us",
@@ -317,9 +321,7 @@
         "to": 0
       },
       "joinDaysBefore": 0,
-      "needs": [
-        "Purchase may be needed"
-      ],
+      "needs": [],
       "steps": [
         "Check the brand’s own terms for the details"
       ],
@@ -330,7 +332,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -353,7 +355,8 @@
       },
       "joinDaysBefore": 0,
       "needs": [
-        "Membership"
+        "Membership",
+        "Purchase may be needed"
       ],
       "steps": [
         "Join the brand’s rewards programme",
@@ -366,7 +369,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -395,15 +398,15 @@
       ],
       "estValue": null,
       "sourceUrl": "https://www.petsmart.com/dog/treats/biscuits-cookies-and-bakery-treats/three-dog-bakery-birthday-confetti-lickn-crunch-sandwich-cookies-13-oz-91653.html",
-      "evidence": "Learn more You may also like Old Mother Hubbard & Milkbar Collaboration All Life Stages Dog Treat - 10 oz (212) $5.99 Add to cart",
-      "evidenceHash": "e606d5f18fbf",
+      "evidence": "Shop now You may also like Old Mother Hubbard & Milkbar Collaboration All Life Stages Dog Treat - 10 oz (212) $5.99 Add to cart",
+      "evidenceHash": "03eac4a12c3d",
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-23",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
-      "changedAt": null
+      "changedAt": "2026-11-30"
     },
     {
       "id": "starbucks-gb",
@@ -434,7 +437,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -472,7 +475,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -507,10 +510,10 @@
       "confidence": "medium",
       "firstSeen": "2026-11-07",
       "lastVerified": "2026-11-16",
-      "status": "active",
-      "failures": 1,
+      "status": "stale",
+      "failures": 2,
       "changedAt": null,
-      "lastError": "HTTP 404"
+      "lastError": "HTTP 403"
     },
     {
       "id": "wingstop-us",
@@ -545,8 +548,9 @@
       "firstSeen": "2026-11-23",
       "lastVerified": "2026-11-23",
       "status": "active",
-      "failures": 0,
-      "changedAt": null
+      "failures": 1,
+      "changedAt": null,
+      "lastError": "page has no birthday reward"
     },
     {
       "id": "qdoba-us",
@@ -582,8 +586,9 @@
       "firstSeen": "2026-11-07",
       "lastVerified": "2026-11-23",
       "status": "active",
-      "failures": 0,
-      "changedAt": null
+      "failures": 1,
+      "changedAt": null,
+      "lastError": "HTTP 403"
     },
     {
       "id": "moes-us",
@@ -614,7 +619,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -647,7 +652,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -685,7 +690,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -720,8 +725,9 @@
       "firstSeen": "2026-11-07",
       "lastVerified": "2026-11-23",
       "status": "active",
-      "failures": 0,
-      "changedAt": null
+      "failures": 1,
+      "changedAt": null,
+      "lastError": "HTTP 403"
     },
     {
       "id": "einstein-bros-us",
@@ -755,8 +761,9 @@
       "firstSeen": "2026-11-07",
       "lastVerified": "2026-11-23",
       "status": "active",
-      "failures": 0,
-      "changedAt": null
+      "failures": 1,
+      "changedAt": null,
+      "lastError": "HTTP 403"
     },
     {
       "id": "dairy-queen-us",
@@ -789,7 +796,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -827,8 +834,9 @@
       "firstSeen": "2026-11-07",
       "lastVerified": "2026-11-23",
       "status": "active",
-      "failures": 0,
-      "changedAt": "2026-11-23"
+      "failures": 1,
+      "changedAt": "2026-11-23",
+      "lastError": "HTTP 403"
     },
     {
       "id": "nothing-bundt-cakes-us",
@@ -861,7 +869,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -894,7 +902,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -927,7 +935,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -965,7 +973,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -1004,7 +1012,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -1040,8 +1048,9 @@
       "firstSeen": "2026-11-07",
       "lastVerified": "2026-11-23",
       "status": "active",
-      "failures": 0,
-      "changedAt": null
+      "failures": 1,
+      "changedAt": null,
+      "lastError": "HTTP 403"
     },
     {
       "id": "american-eagle-us",
@@ -1075,7 +1084,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -1110,7 +1119,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -1148,7 +1157,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -1187,7 +1196,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -1224,7 +1233,7 @@
       "firstSeen": "2026-11-07",
       "lastVerified": "2026-11-09",
       "status": "stale",
-      "failures": 2,
+      "failures": 3,
       "changedAt": "2026-11-09",
       "lastError": "page has no birthday reward"
     },
@@ -1260,7 +1269,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-16",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
       "changedAt": "2026-11-23"
@@ -1297,7 +1306,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "status": "active",
       "failures": 0,
       "changedAt": null
