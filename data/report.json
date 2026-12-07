@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:12:17.928Z",
+  "generatedAt": "2026-12-07T17:13:35.027Z",
   "report": [
     {
       "id": "starbucks-us",
@@ -8,18 +8,20 @@
     },
     {
       "id": "dunkin-us",
-      "status": "active",
-      "reason": "page has no birthday reward"
+      "status": "verified",
+      "confidence": "medium",
+      "url": "https://www.dunkindonuts.com/rewards/"
     },
     {
       "id": "krispy-kreme-us",
-      "status": "active",
-      "reason": "page has no birthday reward"
+      "status": "verified",
+      "confidence": "medium",
+      "url": "https://www.krispykreme.com/rewards"
     },
     {
       "id": "baskin-robbins-us",
       "status": "skipped",
-      "reason": "HTTP 403"
+      "reason": "The operation was aborted due to timeout"
     },
     {
       "id": "cold-stone-us",
@@ -40,18 +42,20 @@
     },
     {
       "id": "taco-bell-us",
-      "status": "active",
-      "reason": "The operation was aborted due to timeout"
+      "status": "verified",
+      "confidence": "medium",
+      "url": "https://www.tacobell.com/newsroom/taco-bell-and-milk-bar-launch-new-birthday-cake-churros-nationwide"
     },
     {
       "id": "dennys-us",
       "status": "skipped",
-      "reason": "HTTP 403"
+      "reason": "HTTP 404"
     },
     {
       "id": "ihop-us",
-      "status": "skipped",
-      "reason": "HTTP 403"
+      "status": "verified",
+      "confidence": "medium",
+      "url": "https://www.ihop.com/en/rewards/free-birthday-pancake"
     },
     {
       "id": "olive-garden-us",
@@ -65,8 +69,9 @@
     },
     {
       "id": "red-robin-us",
-      "status": "active",
-      "reason": "HTTP 403"
+      "status": "verified",
+      "confidence": "high",
+      "url": "https://www.redrobin.com/rewards"
     },
     {
       "id": "buffalo-wild-wings-us",
@@ -86,13 +91,15 @@
     },
     {
       "id": "dominos-us",
-      "status": "skipped",
-      "reason": "page has no birthday reward"
+      "status": "verified",
+      "confidence": "medium",
+      "url": "https://www.dominos.com/about-pizza/occasions/birthday-parties"
     },
     {
       "id": "papa-johns-us",
-      "status": "active",
-      "reason": "redirected off the brand's domain"
+      "status": "verified",
+      "confidence": "medium",
+      "url": "https://www.papajohns.com/contact-us/frequently-asked-papa-rewards-birthday-questions.html"
     },
     {
       "id": "sephora-us",
@@ -221,8 +228,9 @@
     },
     {
       "id": "sonic-us",
-      "status": "stale",
-      "reason": "HTTP 403"
+      "status": "verified",
+      "confidence": "medium",
+      "url": "https://www.sonicdrivein.com/rewards/"
     },
     {
       "id": "arbys-us",
@@ -241,13 +249,15 @@
     },
     {
       "id": "wingstop-us",
-      "status": "active",
-      "reason": "page has no birthday reward"
+      "status": "verified",
+      "confidence": "high",
+      "url": "https://www.wingstop.com/club-wingstop-terms/notice-of-financial-incentives"
     },
     {
       "id": "qdoba-us",
-      "status": "active",
-      "reason": "HTTP 403"
+      "status": "verified",
+      "confidence": "medium",
+      "url": "https://www.qdoba.com/rewards"
     },
     {
       "id": "moes-us",
@@ -269,24 +279,26 @@
     },
     {
       "id": "tropical-smoothie-us",
-      "status": "active",
-      "reason": "HTTP 403"
+      "status": "verified",
+      "confidence": "medium",
+      "url": "https://www.tropicalsmoothiecafe.com/rewards"
     },
     {
       "id": "einstein-bros-us",
-      "status": "active",
-      "reason": "HTTP 403"
+      "status": "verified",
+      "confidence": "medium",
+      "url": "https://www.einsteinbros.com/rewards/"
     },
     {
       "id": "dairy-queen-us",
-      "status": "verified",
-      "confidence": "medium",
-      "url": "https://www.dairyqueen.com/en-us/birthday/"
+      "status": "active",
+      "reason": "HTTP 403"
     },
     {
       "id": "insomnia-cookies-us",
-      "status": "active",
-      "reason": "HTTP 403"
+      "status": "verified",
+      "confidence": "medium",
+      "url": "https://insomniacookies.com/products/6-happy-birthday-gift-box"
     },
     {
       "id": "nothing-bundt-cakes-us",
@@ -325,7 +337,7 @@
     {
       "id": "pizza-hut-us",
       "status": "skipped",
-      "reason": "HTTP 403"
+      "reason": "The operation was aborted due to timeout"
     },
     {
       "id": "marcos-us",
@@ -335,8 +347,9 @@
     },
     {
       "id": "blaze-pizza-us",
-      "status": "active",
-      "reason": "HTTP 403"
+      "status": "verified",
+      "confidence": "medium",
+      "url": "https://www.blazepizza.com/rewards"
     },
     {
       "id": "lush-us",
@@ -371,8 +384,9 @@
     },
     {
       "id": "yankee-candle-us",
-      "status": "skipped",
-      "reason": "HTTP 403"
+      "status": "verified",
+      "confidence": "high",
+      "url": "https://www.yankeecandle.com/rewards.html"
     },
     {
       "id": "dave-and-busters-us",
@@ -394,8 +408,9 @@
     },
     {
       "id": "hot-topic-us",
-      "status": "stale",
-      "reason": "page has no birthday reward"
+      "status": "verified",
+      "confidence": "medium",
+      "url": "https://www.hottopic.com/shop/birthday-cupcake/"
     },
     {
       "id": "gamestop-us",

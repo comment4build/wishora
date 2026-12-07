@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:12:17.927Z",
+  "generatedAt": "2026-12-07T17:13:35.025Z",
   "deals": [
     {
       "id": "dunkin-us",
@@ -30,11 +30,10 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-07",
       "status": "active",
-      "failures": 1,
-      "changedAt": null,
-      "lastError": "page has no birthday reward"
+      "failures": 0,
+      "changedAt": null
     },
     {
       "id": "krispy-kreme-us",
@@ -71,11 +70,10 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-07",
       "status": "active",
-      "failures": 1,
-      "changedAt": null,
-      "lastError": "page has no birthday reward"
+      "failures": 0,
+      "changedAt": null
     },
     {
       "id": "cold-stone-us",
@@ -108,7 +106,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -145,7 +143,7 @@
       "timingVerified": true,
       "confidence": "high",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -183,11 +181,47 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-07",
       "status": "active",
-      "failures": 1,
-      "changedAt": null,
-      "lastError": "The operation was aborted due to timeout"
+      "failures": 0,
+      "changedAt": null
+    },
+    {
+      "id": "ihop-us",
+      "brand": "IHOP",
+      "offer": "Free Pancakes Extravaganza",
+      "categories": [
+        "Food & drink"
+      ],
+      "countries": [
+        "US"
+      ],
+      "kids": false,
+      "window": {
+        "type": "month",
+        "from": 0,
+        "to": 0
+      },
+      "joinDaysBefore": 0,
+      "needs": [
+        "Membership"
+      ],
+      "steps": [
+        "Join the brand’s rewards programme",
+        "Add your birthday to your account",
+        "Check the brand’s own terms for the details"
+      ],
+      "estValue": null,
+      "sourceUrl": "https://www.ihop.com/en/rewards/free-birthday-pancake",
+      "evidence": "Sweeten Your Birthday with the IHOP Free Pancakes Extravaganza!",
+      "evidenceHash": "8dd0b84e1364",
+      "timingVerified": false,
+      "confidence": "medium",
+      "firstSeen": "2026-12-07",
+      "lastVerified": "2026-12-07",
+      "status": "active",
+      "failures": 0,
+      "changedAt": null
     },
     {
       "id": "red-robin-us",
@@ -219,11 +253,10 @@
       "timingVerified": true,
       "confidence": "high",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-07",
       "status": "active",
-      "failures": 1,
-      "changedAt": null,
-      "lastError": "HTTP 403"
+      "failures": 0,
+      "changedAt": null
     },
     {
       "id": "buffalo-wild-wings-us",
@@ -258,7 +291,44 @@
       "timingVerified": true,
       "confidence": "high",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
+      "status": "active",
+      "failures": 0,
+      "changedAt": null
+    },
+    {
+      "id": "dominos-us",
+      "brand": "Domino's",
+      "offer": "Birthday reward for members",
+      "categories": [
+        "Pizza",
+        "Food & drink"
+      ],
+      "countries": [
+        "US"
+      ],
+      "kids": false,
+      "window": {
+        "type": "month",
+        "from": 0,
+        "to": 0
+      },
+      "joinDaysBefore": 0,
+      "needs": [
+        "Membership"
+      ],
+      "steps": [
+        "Join the brand’s rewards programme",
+        "Check the brand’s own terms for the details"
+      ],
+      "estValue": null,
+      "sourceUrl": "https://www.dominos.com/about-pizza/occasions/birthday-parties",
+      "evidence": "When thinking about what to serve, Domino’s recommends: Plenty of pizzas, with options like plain cheese and vegetarian as well as traditional pepperoni A variety",
+      "evidenceHash": "ac50577127d8",
+      "timingVerified": false,
+      "confidence": "medium",
+      "firstSeen": "2026-12-07",
+      "lastVerified": "2026-12-07",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -297,11 +367,10 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-07",
       "status": "active",
-      "failures": 1,
-      "changedAt": null,
-      "lastError": "redirected off the brand's domain"
+      "failures": 0,
+      "changedAt": null
     },
     {
       "id": "ulta-us",
@@ -310,39 +379,6 @@
       "categories": [
         "Beauty",
         "Self-care"
-      ],
-      "countries": [
-        "US"
-      ],
-      "kids": false,
-      "window": {
-        "type": "month",
-        "from": 0,
-        "to": 0
-      },
-      "joinDaysBefore": 0,
-      "needs": [],
-      "steps": [
-        "Check the brand’s own terms for the details"
-      ],
-      "estValue": null,
-      "sourceUrl": "https://www.ulta.com/discover/lifestyle/birthday-gifts-for-best-friend",
-      "evidence": "Birthday Gift Ideas for Best Friend | Ulta Beauty SKIP TO MAIN SKIP TO FOOTER Beauty in 2 hours or less—order online, pick up in",
-      "evidenceHash": "46d7b582f3ae",
-      "timingVerified": false,
-      "confidence": "medium",
-      "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-30",
-      "status": "active",
-      "failures": 0,
-      "changedAt": null
-    },
-    {
-      "id": "old-navy-us",
-      "brand": "Old Navy",
-      "offer": "Free shipping",
-      "categories": [
-        "Fashion"
       ],
       "countries": [
         "US"
@@ -363,13 +399,49 @@
         "Check the brand’s own terms for the details"
       ],
       "estValue": null,
+      "sourceUrl": "https://www.ulta.com/discover/lifestyle/birthday-gifts-for-best-friend",
+      "evidence": "Birthday Gift Ideas for Best Friend | Ulta Beauty SKIP TO MAIN SKIP TO FOOTER Free same day delivery on select orders $35+ thru Dec",
+      "evidenceHash": "87fd1eccf43c",
+      "timingVerified": false,
+      "confidence": "medium",
+      "firstSeen": "2026-11-07",
+      "lastVerified": "2026-12-07",
+      "status": "active",
+      "failures": 0,
+      "changedAt": "2026-12-07"
+    },
+    {
+      "id": "old-navy-us",
+      "brand": "Old Navy",
+      "offer": "Free shipping",
+      "categories": [
+        "Fashion"
+      ],
+      "countries": [
+        "US"
+      ],
+      "kids": false,
+      "window": {
+        "type": "month",
+        "from": 0,
+        "to": 0
+      },
+      "joinDaysBefore": 0,
+      "needs": [
+        "Membership"
+      ],
+      "steps": [
+        "Join the brand’s rewards programme",
+        "Check the brand’s own terms for the details"
+      ],
+      "estValue": null,
       "sourceUrl": "https://oldnavy.gap.com/browse/toddler-girls/bestest-birthday-shop?cid=3044214",
       "evidence": "Toddler Girls The (Bestest!) Birthday Shop Shorts | Old Navy Gap Old Navy Banana Republic Athleta Free shipping on $50+ for rewards members Sign In",
       "evidenceHash": "3063edfe9b55",
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -398,15 +470,15 @@
       ],
       "estValue": null,
       "sourceUrl": "https://www.petsmart.com/dog/treats/biscuits-cookies-and-bakery-treats/three-dog-bakery-birthday-confetti-lickn-crunch-sandwich-cookies-13-oz-91653.html",
-      "evidence": "Shop now You may also like Old Mother Hubbard & Milkbar Collaboration All Life Stages Dog Treat - 10 oz (212) $5.99 Add to cart",
-      "evidenceHash": "03eac4a12c3d",
+      "evidence": "Learn more You may also like Old Mother Hubbard & Milkbar Collaboration All Life Stages Dog Treat - 10 oz (212) $5.99 Add to cart",
+      "evidenceHash": "e606d5f18fbf",
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-23",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "status": "active",
       "failures": 0,
-      "changedAt": "2026-11-30"
+      "changedAt": "2026-12-07"
     },
     {
       "id": "starbucks-gb",
@@ -437,7 +509,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -475,7 +547,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -509,11 +581,10 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-16",
-      "status": "stale",
-      "failures": 2,
-      "changedAt": null,
-      "lastError": "HTTP 403"
+      "lastVerified": "2026-12-07",
+      "status": "active",
+      "failures": 0,
+      "changedAt": null
     },
     {
       "id": "wingstop-us",
@@ -546,11 +617,10 @@
       "timingVerified": true,
       "confidence": "high",
       "firstSeen": "2026-11-23",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-07",
       "status": "active",
-      "failures": 1,
-      "changedAt": null,
-      "lastError": "page has no birthday reward"
+      "failures": 0,
+      "changedAt": null
     },
     {
       "id": "qdoba-us",
@@ -584,11 +654,10 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-07",
       "status": "active",
-      "failures": 1,
-      "changedAt": null,
-      "lastError": "HTTP 403"
+      "failures": 0,
+      "changedAt": null
     },
     {
       "id": "moes-us",
@@ -619,7 +688,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -652,7 +721,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -690,7 +759,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -723,11 +792,10 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-07",
       "status": "active",
-      "failures": 1,
-      "changedAt": null,
-      "lastError": "HTTP 403"
+      "failures": 0,
+      "changedAt": null
     },
     {
       "id": "einstein-bros-us",
@@ -759,11 +827,10 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-07",
       "status": "active",
-      "failures": 1,
-      "changedAt": null,
-      "lastError": "HTTP 403"
+      "failures": 0,
+      "changedAt": null
     },
     {
       "id": "dairy-queen-us",
@@ -798,8 +865,9 @@
       "firstSeen": "2026-11-07",
       "lastVerified": "2026-11-30",
       "status": "active",
-      "failures": 0,
-      "changedAt": null
+      "failures": 1,
+      "changedAt": null,
+      "lastError": "HTTP 403"
     },
     {
       "id": "insomnia-cookies-us",
@@ -827,16 +895,15 @@
       ],
       "estValue": null,
       "sourceUrl": "https://insomniacookies.com/products/6-happy-birthday-gift-box",
-      "evidence": "Do not sell or share my personal information Allow all Customize Allow selection Deny 6\" Happy Birthday Gift Box Accessibility Statement Use code MNMUNCHIES for",
-      "evidenceHash": "c2d4579f8b65",
+      "evidence": "Do not sell or share my personal information Allow all Customize Allow selection Deny 6\" Happy Birthday Gift Box Accessibility Statement Free Delivery on $15+",
+      "evidenceHash": "320a83887c5e",
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-07",
       "status": "active",
-      "failures": 1,
-      "changedAt": "2026-11-23",
-      "lastError": "HTTP 403"
+      "failures": 0,
+      "changedAt": "2026-12-07"
     },
     {
       "id": "nothing-bundt-cakes-us",
@@ -869,7 +936,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -902,7 +969,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -935,7 +1002,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -973,7 +1040,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -1012,7 +1079,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -1046,11 +1113,10 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-07",
       "status": "active",
-      "failures": 1,
-      "changedAt": null,
-      "lastError": "HTTP 403"
+      "failures": 0,
+      "changedAt": null
     },
     {
       "id": "american-eagle-us",
@@ -1084,7 +1150,45 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
+      "status": "active",
+      "failures": 0,
+      "changedAt": null
+    },
+    {
+      "id": "yankee-candle-us",
+      "brand": "Yankee Candle",
+      "offer": "Free Birthday Gift",
+      "categories": [
+        "Crafts & home",
+        "Self-care"
+      ],
+      "countries": [
+        "US"
+      ],
+      "kids": false,
+      "window": {
+        "type": "day",
+        "from": 0,
+        "to": 0
+      },
+      "joinDaysBefore": 0,
+      "needs": [
+        "Membership"
+      ],
+      "steps": [
+        "Join the brand’s rewards programme",
+        "Add your birthday to your account",
+        "Check the brand’s own terms for the details"
+      ],
+      "estValue": null,
+      "sourceUrl": "https://www.yankeecandle.com/rewards.html",
+      "evidence": "Next Next Get a Free Birthday Gift Receive a FREE gift on your birthday — just subscribe for emails and add your birth date to",
+      "evidenceHash": "6553e4df4b83",
+      "timingVerified": true,
+      "confidence": "high",
+      "firstSeen": "2026-12-07",
+      "lastVerified": "2026-12-07",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -1119,7 +1223,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -1157,7 +1261,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -1196,7 +1300,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "status": "active",
       "failures": 0,
       "changedAt": null
@@ -1204,7 +1308,7 @@
     {
       "id": "hot-topic-us",
       "brand": "Hot Topic",
-      "offer": "50% Off",
+      "offer": "60% Off",
       "categories": [
         "Fashion"
       ],
@@ -1226,16 +1330,15 @@
       ],
       "estValue": null,
       "sourceUrl": "https://www.hottopic.com/shop/birthday-cupcake/",
-      "evidence": "Birthday Cupcake | Hot Topic Skip to main content Earn Hot Cash Every $40 Spent* Shop Now Sleep Pants Starting At $20* Shop Now Up",
-      "evidenceHash": "c4dfa44b0578",
+      "evidence": "Birthday Cupcake | Hot Topic Skip to main content Order 🎁 By 12/16 11:59PM PT For 12/24 Delivery* Shop Now Earn Hot Cash Every $40",
+      "evidenceHash": "373092fd4e01",
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-09",
-      "status": "stale",
-      "failures": 3,
-      "changedAt": "2026-11-09",
-      "lastError": "page has no birthday reward"
+      "lastVerified": "2026-12-07",
+      "status": "active",
+      "failures": 0,
+      "changedAt": "2026-12-07"
     },
     {
       "id": "gamestop-us",
@@ -1269,7 +1372,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-16",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "status": "active",
       "failures": 0,
       "changedAt": "2026-11-23"
@@ -1306,7 +1409,7 @@
       "timingVerified": false,
       "confidence": "medium",
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "status": "active",
       "failures": 0,
       "changedAt": null
